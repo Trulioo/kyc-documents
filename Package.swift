@@ -13,15 +13,15 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/Trulioo/kyc-documents-capture.git", exact: "4.1.0"),
-        .package(url: "https://github.com/Trulioo/trulioo-ios.git", exact: "4.1.0"),
+        .package(url: "https://github.com/Trulioo/kyc-documents-capture.git", exact: "4.2.0-beta.0"),
+        .package(url: "https://github.com/Trulioo/trulioo-ios.git", exact: "4.2.0-beta.0"),
         .package(url: "https://github.com/airbnb/lottie-spm.git", exact: "4.5.2"),
     ],
     targets: [
         .binaryTarget(
             name: "TruliooKYCDocuments",
-            url: "https://github.com/Trulioo/kyc-documents/releases/download/4.1.0/TruliooKYCDocuments.xcframework.zip",
-            checksum: "2f678f10253c5e625136ef122fbe050a700c4a578f217f4408895ed912fe2cae"
+            url: "https://github.com/Trulioo/kyc-documents/releases/download/4.2.0-beta.0/TruliooKYCDocuments.xcframework.zip",
+            checksum: "b416209c3db099ff241938ff688439779b05ed79cf3857b1f0ecbf32f060cec4"
         ),
         .target(
             name: "TruliooKYCDocumentsDependencies",
